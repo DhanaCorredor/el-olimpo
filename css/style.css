@@ -59,13 +59,13 @@ p{margin:0 0 1.1em}
 /* Hero */
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .hero{position:relative;display:flex;flex-direction:column;background:#000;overflow:hidden;padding-top:var(--hh)}
-.hero__media{position:relative;margin:0;height:50svh;width:100%;order:-1}
+.hero__media{position:relative;margin:0;height:54svh;width:100%;order:-1}
 .hero__media img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;-webkit-mask-image:radial-gradient(ellipse 62% 58% at 50% 42%,#000 25%,transparent 100%);mask-image:radial-gradient(ellipse 62% 58% at 50% 42%,#000 25%,transparent 100%)}
-.hero__in{position:relative;z-index:1;margin-top:-3.5rem;padding-bottom:.5rem}
-.hero__logo{margin:0 0 1rem}
+.hero__in{position:relative;z-index:1;margin-top:-3.5rem;padding-bottom:1rem}
+.hero__logo{margin:0 0 1.25rem}
 .hero__logo img{width:min(250px,62%);height:auto;margin-inline:auto}
 .hero__txt{text-align:center}
-.hero__tag{font:italic 400 clamp(1.5rem,5vw,2.1rem)/1.2 var(--serif);margin:0 0 1rem}
+.hero__tag{font:italic 400 clamp(1.5rem,5vw,2.1rem)/1.2 var(--serif);margin:0 0 1.25rem}
 .hero__tag em{color:var(--gold)}
 .hero .actions{justify-content:center}
 .js .header:not(.scrolled) .logo{opacity:0;pointer-events:none}
@@ -99,10 +99,6 @@ p{margin:0 0 1.1em}
 .steps span{font:500 2.6rem/1 var(--serif);font-variant-numeric:lining-nums;color:var(--gold)}
 .steps h3{font-size:1.5rem;margin:.4rem 0 .3rem}
 .steps p{color:var(--muted);margin:0}
-
-@media (max-width:899px){
-  #historia h2{color:var(--gold)}
-}
 
 @media (max-width:639px){
   .steps{gap:0;margin-bottom:2rem}
