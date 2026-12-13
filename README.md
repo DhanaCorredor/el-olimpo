@@ -2,6 +2,8 @@
 
 Landing page de **El Olimpo**, crema de ron venezolano artesanal. Sitio estático (HTML, CSS y JS vanilla, sin build) con pedidos por WhatsApp.
 
+**En línea:** https://el-olimpo.vercel.app/
+
 ## Ver en local
 Abre `index.html` en el navegador.
 
