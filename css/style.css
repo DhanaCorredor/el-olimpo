@@ -103,7 +103,7 @@ p{margin:0 0 1.1em}
 
 @media (max-width:899px){
   #presentaciones{padding-top:3rem}
-  #historia .eyebrow,#historia h2,.delivery .eyebrow,.delivery h3{text-align:center}
+  #historia .eyebrow,.delivery .eyebrow{text-align:center}
 }
 
 @media (max-width:639px){
