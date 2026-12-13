@@ -70,6 +70,22 @@
     window.open(`https://wa.me/${WA}?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener');
   });
 
+  // Carrusel de la galería
+  const track = document.querySelector('.gallery');
+  const prev = document.querySelector('.carousel__btn--prev');
+  const next = document.querySelector('.carousel__btn--next');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const updateArrows = () => {
+    prev.disabled = track.scrollLeft <= 2;
+    next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 2;
+  };
+  const go = dir => track.scrollBy({ left: dir * track.clientWidth * 0.8, behavior: reduce ? 'auto' : 'smooth' });
+  prev.addEventListener('click', () => go(-1));
+  next.addEventListener('click', () => go(1));
+  track.addEventListener('scroll', updateArrows, { passive: true });
+  window.addEventListener('resize', updateArrows);
+  updateArrows();
+
   // Lightbox
   const lb = document.getElementById('lightbox');
   const lbImg = lb.querySelector('img');
