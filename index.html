@@ -12,7 +12,7 @@
 <meta property="og:locale" content="es_VE">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="stylesheet" href="css/style.css">
 <script>document.documentElement.classList.add("js")</script>
@@ -22,7 +22,7 @@
 
 <header class="header">
   <div class="wrap header__in">
-    <a href="#inicio" class="logo" aria-label="El Olimpo, inicio"><img src="img/logo.png" width="535" height="364" alt="El Olimpo"></a>
+    <a href="#inicio" class="logo" aria-label="El Olimpo, inicio"><img src="img/logo.webp" width="535" height="364" alt="El Olimpo"></a>
     <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú"><span></span><span></span></button>
     <nav class="nav" id="nav" aria-label="Principal">
       <a href="#historia">Historia</a>
@@ -30,9 +30,9 @@
       <a href="#ocasiones">Ocasiones</a>
       <a href="#galeria">Galería</a>
       <a href="#contacto">Contacto</a>
-      <a class="nav__cta" href="#pedido">Haz tu pedido</a>
+      <a class="nav__cta" href="#form-pedido">Haz tu pedido</a>
     </nav>
-    <a class="btn btn--sm header__cta" href="#pedido">Haz tu pedido</a>
+    <a class="btn btn--sm header__cta" href="#form-pedido">Haz tu pedido</a>
     <div class="header__social">
       <a href="https://instagram.com/poncheolimpo" target="_blank" rel="noopener" aria-label="Instagram @poncheolimpo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg></a>
       <a href="https://wa.me/584127209355" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true" fill="currentColor"><path d="M16.003 3C9.373 3 4 8.373 4 15c0 2.385.697 4.61 1.9 6.484L4 29l7.7-1.857A11.94 11.94 0 0 0 16.003 27C22.63 27 28 21.627 28 15S22.63 3 16.003 3zm0 21.8a9.77 9.77 0 0 1-4.99-1.37l-.358-.213-4.57 1.103 1.14-4.45-.233-.37A9.77 9.77 0 0 1 6.2 15c0-5.412 4.39-9.8 9.803-9.8S25.8 9.588 25.8 15s-4.385 9.8-9.797 9.8zm5.37-7.33c-.295-.147-1.74-.858-2.01-.956-.27-.1-.466-.147-.662.147-.197.295-.76.956-.932 1.153-.17.197-.343.22-.638.074-.295-.147-1.245-.459-2.37-1.462-.876-.78-1.467-1.745-1.64-2.04-.17-.295-.018-.454.13-.6.133-.132.295-.343.442-.515.148-.172.197-.295.295-.49.1-.198.05-.37-.024-.516-.074-.147-.662-1.595-.907-2.185-.24-.573-.482-.496-.662-.505l-.565-.01c-.197 0-.516.074-.786.37-.27.295-1.03 1.007-1.03 2.455s1.055 2.848 1.202 3.045c.147.197 2.075 3.17 5.03 4.445.703.303 1.252.484 1.68.62.706.225 1.348.193 1.856.117.566-.085 1.74-.71 1.986-1.397.245-.688.245-1.278.172-1.4-.074-.123-.27-.197-.565-.344z"/></svg></a>
@@ -44,14 +44,14 @@
 
 <section class="hero" id="inicio">
   <figure class="hero__media">
-    <img src="img/06-teal-mano-guante-copa.jpg" width="720" height="1080" fetchpriority="high" alt="Mano con guante negro sosteniendo una copa de crema de ron frente a una cortina de terciopelo azul">
+    <img src="img/06-teal-mano-guante-copa.webp" srcset="img/06-teal-mano-guante-copa-480.webp 480w, img/06-teal-mano-guante-copa.webp 720w" sizes="(min-width:900px) 700px, 100vw" width="720" height="1080" fetchpriority="high" alt="Mano con guante negro sosteniendo una copa de crema de ron frente a una cortina de terciopelo azul">
   </figure>
   <div class="wrap hero__in">
     <div class="hero__txt">
-      <h1 class="hero__logo"><img src="img/logo.png" width="535" height="364" alt="El Olimpo"><span class="sr">Crema de ron venezolano artesanal</span></h1>
+      <h1 class="hero__logo"><img src="img/logo.webp" width="535" height="364" alt="El Olimpo"><span class="sr">Crema de ron venezolano artesanal</span></h1>
       <p class="hero__tag">Tradición que une, <em>elegancia que perdura.</em></p>
       <div class="actions">
-        <a class="btn" href="#pedido">Haz tu pedido</a>
+        <a class="btn" href="#form-pedido">Haz tu pedido</a>
       </div>
     </div>
   </div>
@@ -60,7 +60,7 @@
 <section class="sec" id="historia">
   <div class="wrap split">
     <figure class="frame reveal">
-      <img src="img/07-teal-servido-botella.jpg" width="720" height="1080" loading="lazy" alt="Crema de ron El Olimpo sirviéndose desde la botella en una copa martini, con una mano enguantada sosteniendo la copa">
+      <img decoding="async" src="img/07-teal-servido-botella.webp" srcset="img/07-teal-servido-botella-480.webp 480w, img/07-teal-servido-botella.webp 720w" sizes="(min-width:900px) 440px, 90vw" width="720" height="1080" loading="lazy" alt="Crema de ron El Olimpo sirviéndose desde la botella en una copa martini, con una mano enguantada sosteniendo la copa">
     </figure>
     <div class="reveal">
       <p class="eyebrow">Nuestra historia</p>
@@ -80,7 +80,7 @@
     </header>
     <div class="cards">
       <article class="card reveal">
-        <img src="img/13-rojo-botella-copa-ambar.jpg" width="720" height="1080" loading="lazy" alt="Botella de El Olimpo Edición Clásica junto a una copa de crema de ron sobre fondo rojo">
+        <img decoding="async" src="img/13-rojo-botella-copa-ambar.webp" srcset="img/13-rojo-botella-copa-ambar-480.webp 480w, img/13-rojo-botella-copa-ambar.webp 720w" sizes="(min-width:900px) 580px, 90vw" width="720" height="1080" loading="lazy" alt="Botella de El Olimpo Edición Clásica junto a una copa de crema de ron sobre fondo rojo">
         <div class="card__body">
           <h3>Edición Clásica</h3>
           <p class="card__size">750 ml</p>
@@ -89,7 +89,7 @@
         </div>
       </article>
       <article class="card reveal">
-        <img src="img/09-rojo-estuche-botella-copa.jpg" width="720" height="1080" loading="lazy" alt="Botella de El Olimpo Edición Especial con una copa sobre un estuche negro y regalos de rayas rojas y blancas">
+        <img decoding="async" src="img/09-rojo-estuche-botella-copa.webp" srcset="img/09-rojo-estuche-botella-copa-480.webp 480w, img/09-rojo-estuche-botella-copa.webp 720w" sizes="(min-width:900px) 580px, 90vw" width="720" height="1080" loading="lazy" alt="Botella de El Olimpo Edición Especial con una copa sobre un estuche negro y regalos de rayas rojas y blancas">
         <div class="card__body">
           <h3>Edición Especial</h3>
           <p class="card__size">500 ml</p>
@@ -110,7 +110,7 @@
     </header>
     <div class="cards">
       <article class="card card--wide reveal">
-        <img src="img/12-rojo-cenital-caja.jpg" width="720" height="1080" loading="lazy" alt="Vista desde arriba de una botella de El Olimpo en una caja negra de regalo, con una copa y otra botella">
+        <img decoding="async" src="img/12-rojo-cenital-caja.webp" srcset="img/12-rojo-cenital-caja-480.webp 480w, img/12-rojo-cenital-caja.webp 720w" sizes="(min-width:900px) 580px, 90vw" width="720" height="1080" loading="lazy" alt="Vista desde arriba de una botella de El Olimpo en una caja negra de regalo, con una copa y otra botella">
         <div class="card__body">
           <h3>Encuentros empresariales</h3>
           <ul class="list">
@@ -119,7 +119,7 @@
         </div>
       </article>
       <article class="card card--wide reveal">
-        <img src="img/04-rojo-brindis-manos.jpg" width="720" height="1080" loading="lazy" alt="Dos personas brindando con copas de crema de ron El Olimpo sobre un fondo rojo">
+        <img decoding="async" src="img/04-rojo-brindis-manos.webp" srcset="img/04-rojo-brindis-manos-480.webp 480w, img/04-rojo-brindis-manos.webp 720w" sizes="(min-width:900px) 580px, 90vw" width="720" height="1080" loading="lazy" alt="Dos personas brindando con copas de crema de ron El Olimpo sobre un fondo rojo">
         <div class="card__body">
           <h3>Celebraciones familiares y sociales</h3>
           <ul class="list">
@@ -152,6 +152,7 @@
       <p>También disponemos de entrega Pick-Up previa coordinación, para que pases a buscar tu pedido cuando mejor se adapte a tu día.</p>
     </aside>
     <form class="form reveal" id="form-pedido" novalidate>
+      <p class="eyebrow">Pedido por WhatsApp</p>
       <h3>Arma tu pedido</h3>
       <p class="form__hint">Completa los datos y se abrirá WhatsApp con tu pedido listo para enviar.</p>
       <div class="grid">
@@ -199,14 +200,14 @@
       <h2>El Olimpo en cada detalle</h2>
     </header>
     <ul class="gallery">
-      <li><button type="button"><img src="img/01-teal-botella-acostada-copa.jpg" width="720" height="1080" loading="lazy" alt="Botella de El Olimpo acostada y una copa de crema de ron con borde caramelo sobre terciopelo azul verdoso"></button></li>
-      <li><button type="button"><img src="img/10-detalle-etiqueta-copa.jpg" width="720" height="1080" loading="lazy" alt="Primer plano de la etiqueta de El Olimpo con una copa inclinada sostenida por una mano enguantada"></button></li>
-      <li><button type="button"><img src="img/03-teal-botellas-apiladas.jpg" width="720" height="1080" loading="lazy" alt="Tres botellas de El Olimpo apiladas con anillos dorados sobre terciopelo"></button></li>
-      <li><button type="button"><img src="img/05-rojo-regalos-botella-copa.jpg" width="720" height="1080" loading="lazy" alt="Botella y copa de El Olimpo entre regalos de rayas rojas y blancas, con una persona sentada al lado"></button></li>
-      <li><button type="button"><img src="img/02-teal-botella-copa-reflejo.jpg" width="720" height="1080" loading="lazy" alt="Botella de El Olimpo junto a una copa martini sobre terciopelo azul verdoso, con su reflejo en un espejo"></button></li>
-      <li><button type="button"><img src="img/08-mixto-botellas-regalo-mono-azul.jpg" width="720" height="1080" loading="lazy" alt="Botellas de El Olimpo con una copa, un regalo estampado y un moño azul"></button></li>
-      <li><button type="button"><img src="img/11-rojo-estuche-abierto.jpg" width="720" height="1080" loading="lazy" alt="Botella de El Olimpo dentro de un estuche negro abierto, junto a otra botella y una copa"></button></li>
-      <li><button type="button"><img src="img/14-teal-botella-anillos-copa.jpg" width="720" height="1080" loading="lazy" alt="Botella de El Olimpo acostada con anillos dorados y una copa de crema de ron"></button></li>
+      <li><button type="button"><img decoding="async" src="img/01-teal-botella-acostada-copa.webp" srcset="img/01-teal-botella-acostada-copa-480.webp 480w, img/01-teal-botella-acostada-copa.webp 720w" sizes="(min-width:900px) 290px, (min-width:640px) 33vw, 50vw" width="720" height="1080" loading="lazy" alt="Botella de El Olimpo acostada y una copa de crema de ron con borde caramelo sobre terciopelo azul verdoso"></button></li>
+      <li><button type="button"><img decoding="async" src="img/10-detalle-etiqueta-copa.webp" srcset="img/10-detalle-etiqueta-copa-480.webp 480w, img/10-detalle-etiqueta-copa.webp 720w" sizes="(min-width:900px) 290px, (min-width:640px) 33vw, 50vw" width="720" height="1080" loading="lazy" alt="Primer plano de la etiqueta de El Olimpo con una copa inclinada sostenida por una mano enguantada"></button></li>
+      <li><button type="button"><img decoding="async" src="img/03-teal-botellas-apiladas.webp" srcset="img/03-teal-botellas-apiladas-480.webp 480w, img/03-teal-botellas-apiladas.webp 720w" sizes="(min-width:900px) 290px, (min-width:640px) 33vw, 50vw" width="720" height="1080" loading="lazy" alt="Tres botellas de El Olimpo apiladas con anillos dorados sobre terciopelo"></button></li>
+      <li><button type="button"><img decoding="async" src="img/05-rojo-regalos-botella-copa.webp" srcset="img/05-rojo-regalos-botella-copa-480.webp 480w, img/05-rojo-regalos-botella-copa.webp 720w" sizes="(min-width:900px) 290px, (min-width:640px) 33vw, 50vw" width="720" height="1080" loading="lazy" alt="Botella y copa de El Olimpo entre regalos de rayas rojas y blancas, con una persona sentada al lado"></button></li>
+      <li><button type="button"><img decoding="async" src="img/02-teal-botella-copa-reflejo.webp" srcset="img/02-teal-botella-copa-reflejo-480.webp 480w, img/02-teal-botella-copa-reflejo.webp 720w" sizes="(min-width:900px) 290px, (min-width:640px) 33vw, 50vw" width="720" height="1080" loading="lazy" alt="Botella de El Olimpo junto a una copa martini sobre terciopelo azul verdoso, con su reflejo en un espejo"></button></li>
+      <li><button type="button"><img decoding="async" src="img/08-mixto-botellas-regalo-mono-azul.webp" srcset="img/08-mixto-botellas-regalo-mono-azul-480.webp 480w, img/08-mixto-botellas-regalo-mono-azul.webp 720w" sizes="(min-width:900px) 290px, (min-width:640px) 33vw, 50vw" width="720" height="1080" loading="lazy" alt="Botellas de El Olimpo con una copa, un regalo estampado y un moño azul"></button></li>
+      <li><button type="button"><img decoding="async" src="img/11-rojo-estuche-abierto.webp" srcset="img/11-rojo-estuche-abierto-480.webp 480w, img/11-rojo-estuche-abierto.webp 720w" sizes="(min-width:900px) 290px, (min-width:640px) 33vw, 50vw" width="720" height="1080" loading="lazy" alt="Botella de El Olimpo dentro de un estuche negro abierto, junto a otra botella y una copa"></button></li>
+      <li><button type="button"><img decoding="async" src="img/14-teal-botella-anillos-copa.webp" srcset="img/14-teal-botella-anillos-copa-480.webp 480w, img/14-teal-botella-anillos-copa.webp 720w" sizes="(min-width:900px) 290px, (min-width:640px) 33vw, 50vw" width="720" height="1080" loading="lazy" alt="Botella de El Olimpo acostada con anillos dorados y una copa de crema de ron"></button></li>
     </ul>
   </div>
 </section>
@@ -227,7 +228,7 @@
 
 <footer class="footer">
   <div class="wrap footer__in">
-    <img class="footer__logo" src="img/logo.png" width="535" height="364" loading="lazy" alt="El Olimpo">
+    <img class="footer__logo" src="img/logo.webp" width="535" height="364" loading="lazy" alt="El Olimpo">
     <p class="footer__tag">Tradición que une, elegancia que perdura.</p>
     <p class="footer__legal">Consumo responsable. Venta exclusiva a mayores de 18 años (+18).</p>
   </div>

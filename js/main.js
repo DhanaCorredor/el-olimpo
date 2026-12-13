@@ -12,6 +12,7 @@
   });
   nav.addEventListener('click', e => { if (e.target.closest('a')) closeNav(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNav(); });
+  document.addEventListener('click', e => { if (nav.classList.contains('open') && !e.target.closest('.header')) closeNav(); });
 
   // Logo del header solo tras salir del hero
   const hdr = document.querySelector('.header');
@@ -32,7 +33,7 @@
   const sel = form.elements.presentacion;
   document.querySelectorAll('[data-pedir]').forEach(b => b.addEventListener('click', () => {
     sel.value = b.dataset.pedir;
-    document.getElementById('pedido').scrollIntoView({ behavior: 'smooth' });
+    form.scrollIntoView({ behavior: 'smooth' });
     setTimeout(() => form.elements.cantidad.focus({ preventScroll: true }), 600);
   }));
 

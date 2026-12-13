@@ -1,6 +1,6 @@
 # Catálogo de fotos — El Olimpo
 
-Todas: JPEG 720×1080 (vertical 2:3). Sesión con dos ambientes: **TEAL** (terciopelo azul-verde, nocturno, elegante) y **ROJO** (fondo rojo con regalos rayados, navideño/regalo). Archivos YA renombrados en `img/NN-nombre.jpg`. Columna "Original" = `WhatsApp Image 2026-12-12 at 17.13.<X>.jpeg` (solo histórico). Duplicado `32 (2)` eliminado.
+Todas: JPEG 720×1080 (vertical 2:3). Sesión con dos ambientes: **TEAL** (terciopelo azul-verde, nocturno, elegante) y **ROJO** (fondo rojo con regalos rayados, navideño/regalo). Archivos YA renombrados en `img/NN-nombre.webp` (+ `-480.webp` para móvil). Columna "Original" = `WhatsApp Image 2026-12-12 at 17.13.<X>.jpeg` (solo histórico). Duplicado `32 (2)` eliminado.
 
 | # | Original | Archivo (`img/…jpg`) | Qué muestra | Uso sugerido |
 |---|----------|------------------|-------------|--------------|
