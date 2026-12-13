@@ -19,6 +19,11 @@
   const onScroll = () => hdr.classList.toggle('scrolled', window.scrollY > window.innerHeight * 0.55);
   onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
 
+  // Animaciones: pasos y tarjetas aparecen escalonados
+  document.querySelectorAll('.steps li').forEach(li => li.classList.add('reveal'));
+  document.querySelectorAll('.steps, .cards').forEach(g =>
+    [...g.children].forEach((el, i) => el.style.setProperty('--d', (i * 0.14) + 's')));
+
   // Reveal al hacer scroll
   const items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
