@@ -59,7 +59,7 @@
     err.hidden = true;
     const lines = [
       'Hola, quiero hacer un pedido de El Olimpo:',
-      `• Presentación: ${f.presentacion.value}`,
+      `• Presentación: Edición ${f.presentacion.value}`,
       `• Cantidad: ${qty} ${qty === 1 ? 'botella' : 'botellas'}`,
       `• Nombre: ${f.nombre.value.trim()}`,
       `• Zona de entrega: ${f.zona.value.trim()}`,

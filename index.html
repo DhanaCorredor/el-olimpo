@@ -80,7 +80,7 @@
           <h3>Edición Clásica</h3>
           <p class="card__size">750 ml</p>
           <p>Nuestra botella emblemática, pensada para acompañar festividades, cenas importantes y brindis de esos momentos especiales que merecen quedarse en la memoria.</p>
-          <button class="btn" type="button" data-pedir="Edición Clásica (750 ml)">Pedir Edición Clásica</button>
+          <button class="btn" type="button" data-pedir="Clásica (750 ml)">Pedir Edición Clásica</button>
         </div>
       </article>
       <article class="card reveal">
@@ -89,7 +89,7 @@
           <h3>Edición Especial</h3>
           <p class="card__size">500 ml</p>
           <p>El tamaño perfecto para sorprender y compartir. Formato elegante y versátil, creado para convertirse en el detalle perfecto en bodas, celebraciones familiares, cajas navideñas y atenciones corporativas que dejan huella.</p>
-          <button class="btn" type="button" data-pedir="Edición Especial (500 ml)">Pedir Edición Especial</button>
+          <button class="btn" type="button" data-pedir="Especial (500 ml)">Pedir Edición Especial</button>
         </div>
       </article>
     </div>
@@ -169,13 +169,13 @@
         <div class="field">
           <label for="presentacion">Presentación</label>
           <select id="presentacion" name="presentacion" required>
-            <option value="">Selecciona una opción</option>
-            <option>Edición Clásica (750 ml)</option>
-            <option>Edición Especial (500 ml)</option>
+            <option value="">Elige una opción</option>
+            <option>Clásica (750 ml)</option>
+            <option>Especial (500 ml)</option>
           </select>
         </div>
         <div class="field">
-          <label for="cantidad">Cantidad de botellas</label>
+          <label for="cantidad">Cantidad</label>
           <input id="cantidad" name="cantidad" type="number" min="1" max="99" value="1" inputmode="numeric" required>
         </div>
         <div class="field">
@@ -194,7 +194,7 @@
       </fieldset>
       <div class="field">
         <label for="nota">Nota (opcional)</label>
-        <textarea id="nota" name="nota" rows="3"></textarea>
+        <textarea id="nota" name="nota" rows="2"></textarea>
       </div>
       <p class="form__err" id="form-err" role="alert" hidden></p>
       <button class="btn btn--wa" type="submit">Enviar pedido por WhatsApp</button>
